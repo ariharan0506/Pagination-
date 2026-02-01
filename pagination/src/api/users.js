@@ -1,0 +1,722 @@
+import { use } from "react"
+
+const users =[{
+  "id": 1,
+  "first_name": "Whit",
+  "last_name": "Loddon",
+  "email": "wloddon0@dmoz.org",
+  "gender": "Male",
+  "ip_address": "24.44.140.120"
+}, {
+  "id": 2,
+  "first_name": "Gypsy",
+  "last_name": "Danbye",
+  "email": "gdanbye1@seesaa.net",
+  "gender": "Female",
+  "ip_address": "217.42.140.160"
+}, {
+  "id": 3,
+  "first_name": "Abner",
+  "last_name": "Crafter",
+  "email": "acrafter2@discovery.com",
+  "gender": "Male",
+  "ip_address": "238.169.8.161"
+}, {
+  "id": 4,
+  "first_name": "Parrnell",
+  "last_name": "Grishakin",
+  "email": "pgrishakin3@soup.io",
+  "gender": "Male",
+  "ip_address": "183.155.106.109"
+}, {
+  "id": 5,
+  "first_name": "Denys",
+  "last_name": "Frankling",
+  "email": "dfrankling4@smugmug.com",
+  "gender": "Female",
+  "ip_address": "74.82.148.68"
+}, {
+  "id": 6,
+  "first_name": "Amelia",
+  "last_name": "Stonhard",
+  "email": "astonhard5@so-net.ne.jp",
+  "gender": "Female",
+  "ip_address": "32.180.189.164"
+}, {
+  "id": 7,
+  "first_name": "Kevan",
+  "last_name": "Fidelli",
+  "email": "kfidelli6@earthlink.net",
+  "gender": "Male",
+  "ip_address": "254.11.88.25"
+}, {
+  "id": 8,
+  "first_name": "Ursa",
+  "last_name": "Durbyn",
+  "email": "udurbyn7@dyndns.org",
+  "gender": "Female",
+  "ip_address": "125.73.67.47"
+}, {
+  "id": 9,
+  "first_name": "Victoria",
+  "last_name": "Lummus",
+  "email": "vlummus8@gmpg.org",
+  "gender": "Female",
+  "ip_address": "80.154.77.110"
+}, {
+  "id": 10,
+  "first_name": "Toni",
+  "last_name": "Stanyland",
+  "email": "tstanyland9@state.gov",
+  "gender": "Female",
+  "ip_address": "1.131.66.67"
+}, {
+  "id": 11,
+  "first_name": "Debora",
+  "last_name": "Vasquez",
+  "email": "dvasqueza@nps.gov",
+  "gender": "Female",
+  "ip_address": "137.17.61.219"
+}, {
+  "id": 12,
+  "first_name": "Merilee",
+  "last_name": "Braybrookes",
+  "email": "mbraybrookesb@army.mil",
+  "gender": "Female",
+  "ip_address": "137.171.245.139"
+}, {
+  "id": 13,
+  "first_name": "Garrek",
+  "last_name": "Scapelhorn",
+  "email": "gscapelhornc@vkontakte.ru",
+  "gender": "Male",
+  "ip_address": "197.9.140.213"
+}, {
+  "id": 14,
+  "first_name": "Towny",
+  "last_name": "Anglish",
+  "email": "tanglishd@homestead.com",
+  "gender": "Male",
+  "ip_address": "226.27.152.160"
+}, {
+  "id": 15,
+  "first_name": "Earle",
+  "last_name": "Ranklin",
+  "email": "erankline@is.gd",
+  "gender": "Male",
+  "ip_address": "255.182.10.75"
+}, {
+  "id": 16,
+  "first_name": "Yvor",
+  "last_name": "Brion",
+  "email": "ybrionf@who.int",
+  "gender": "Male",
+  "ip_address": "35.97.219.110"
+}, {
+  "id": 17,
+  "first_name": "Bink",
+  "last_name": "Bailess",
+  "email": "bbailessg@a8.net",
+  "gender": "Male",
+  "ip_address": "159.81.65.217"
+}, {
+  "id": 18,
+  "first_name": "Sibel",
+  "last_name": "Van Hesteren",
+  "email": "svanhesterenh@yahoo.co.jp",
+  "gender": "Female",
+  "ip_address": "37.166.130.99"
+}, {
+  "id": 19,
+  "first_name": "Sibella",
+  "last_name": "Bench",
+  "email": "sbenchi@nydailynews.com",
+  "gender": "Female",
+  "ip_address": "40.100.179.45"
+}, {
+  "id": 20,
+  "first_name": "Corbie",
+  "last_name": "Spavins",
+  "email": "cspavinsj@yellowbook.com",
+  "gender": "Male",
+  "ip_address": "102.92.133.145"
+}, {
+  "id": 21,
+  "first_name": "Beth",
+  "last_name": "Battersby",
+  "email": "bbattersbyk@cmu.edu",
+  "gender": "Female",
+  "ip_address": "194.248.28.186"
+}, {
+  "id": 22,
+  "first_name": "Tab",
+  "last_name": "Davidowich",
+  "email": "tdavidowichl@diigo.com",
+  "gender": "Male",
+  "ip_address": "123.105.144.163"
+}, {
+  "id": 23,
+  "first_name": "Adan",
+  "last_name": "Leavesley",
+  "email": "aleavesleym@wikispaces.com",
+  "gender": "Female",
+  "ip_address": "50.68.163.32"
+}, {
+  "id": 24,
+  "first_name": "Maurene",
+  "last_name": "Delgardillo",
+  "email": "mdelgardillon@cloudflare.com",
+  "gender": "Female",
+  "ip_address": "95.157.147.23"
+}, {
+  "id": 25,
+  "first_name": "Ben",
+  "last_name": "Quilliam",
+  "email": "bquilliamo@ifeng.com",
+  "gender": "Male",
+  "ip_address": "102.54.201.3"
+}, {
+  "id": 26,
+  "first_name": "Darda",
+  "last_name": "Ashbrook",
+  "email": "dashbrookp@nature.com",
+  "gender": "Non-binary",
+  "ip_address": "120.172.156.133"
+}, {
+  "id": 27,
+  "first_name": "Milt",
+  "last_name": "le Keux",
+  "email": "mlekeuxq@woothemes.com",
+  "gender": "Male",
+  "ip_address": "166.236.202.45"
+}, {
+  "id": 28,
+  "first_name": "Errol",
+  "last_name": "Campana",
+  "email": "ecampanar@webs.com",
+  "gender": "Polygender",
+  "ip_address": "13.197.8.200"
+}, {
+  "id": 29,
+  "first_name": "Orazio",
+  "last_name": "Lothean",
+  "email": "olotheans@xrea.com",
+  "gender": "Male",
+  "ip_address": "81.107.218.151"
+}, {
+  "id": 30,
+  "first_name": "Georgeanna",
+  "last_name": "Symcoxe",
+  "email": "gsymcoxet@sphinn.com",
+  "gender": "Female",
+  "ip_address": "44.124.86.124"
+}, {
+  "id": 31,
+  "first_name": "Chucho",
+  "last_name": "Tiltman",
+  "email": "ctiltmanu@edublogs.org",
+  "gender": "Bigender",
+  "ip_address": "63.145.239.165"
+}, {
+  "id": 32,
+  "first_name": "Robin",
+  "last_name": "Blaine",
+  "email": "rblainev@mozilla.org",
+  "gender": "Genderfluid",
+  "ip_address": "45.177.234.193"
+}, {
+  "id": 33,
+  "first_name": "Kevon",
+  "last_name": "Reasce",
+  "email": "kreascew@bigcartel.com",
+  "gender": "Genderfluid",
+  "ip_address": "123.213.81.59"
+}, {
+  "id": 34,
+  "first_name": "Hendrick",
+  "last_name": "Geany",
+  "email": "hgeanyx@skyrock.com",
+  "gender": "Male",
+  "ip_address": "56.65.97.249"
+}, {
+  "id": 35,
+  "first_name": "Chloette",
+  "last_name": "Shilleto",
+  "email": "cshilletoy@bravesites.com",
+  "gender": "Female",
+  "ip_address": "96.144.72.41"
+}, {
+  "id": 36,
+  "first_name": "Marji",
+  "last_name": "Benjafield",
+  "email": "mbenjafieldz@godaddy.com",
+  "gender": "Female",
+  "ip_address": "245.77.41.31"
+}, {
+  "id": 37,
+  "first_name": "Danit",
+  "last_name": "Anstey",
+  "email": "danstey10@wikispaces.com",
+  "gender": "Female",
+  "ip_address": "211.201.28.107"
+}, {
+  "id": 38,
+  "first_name": "Bald",
+  "last_name": "Meharry",
+  "email": "bmeharry11@so-net.ne.jp",
+  "gender": "Male",
+  "ip_address": "0.253.122.189"
+}, {
+  "id": 39,
+  "first_name": "Rosmunda",
+  "last_name": "Holleworth",
+  "email": "rholleworth12@123-reg.co.uk",
+  "gender": "Female",
+  "ip_address": "58.59.159.211"
+}, {
+  "id": 40,
+  "first_name": "Priscilla",
+  "last_name": "Pauletto",
+  "email": "ppauletto13@cnbc.com",
+  "gender": "Genderfluid",
+  "ip_address": "76.121.16.104"
+}, {
+  "id": 41,
+  "first_name": "Wenona",
+  "last_name": "Posner",
+  "email": "wposner14@altervista.org",
+  "gender": "Female",
+  "ip_address": "68.34.181.205"
+}, {
+  "id": 42,
+  "first_name": "Van",
+  "last_name": "Robshaw",
+  "email": "vrobshaw15@geocities.jp",
+  "gender": "Male",
+  "ip_address": "220.6.38.200"
+}, {
+  "id": 43,
+  "first_name": "Quinton",
+  "last_name": "Cuzen",
+  "email": "qcuzen16@phoca.cz",
+  "gender": "Male",
+  "ip_address": "244.255.28.107"
+}, {
+  "id": 44,
+  "first_name": "Becka",
+  "last_name": "Wafer",
+  "email": "bwafer17@si.edu",
+  "gender": "Genderqueer",
+  "ip_address": "84.172.81.111"
+}, {
+  "id": 45,
+  "first_name": "Cori",
+  "last_name": "Wollacott",
+  "email": "cwollacott18@comcast.net",
+  "gender": "Female",
+  "ip_address": "119.59.1.175"
+}, {
+  "id": 46,
+  "first_name": "Andrea",
+  "last_name": "Meeus",
+  "email": "ameeus19@weather.com",
+  "gender": "Male",
+  "ip_address": "210.130.110.17"
+}, {
+  "id": 47,
+  "first_name": "Carlita",
+  "last_name": "Point",
+  "email": "cpoint1a@marketwatch.com",
+  "gender": "Female",
+  "ip_address": "156.60.167.38"
+}, {
+  "id": 48,
+  "first_name": "Sondra",
+  "last_name": "Iuorio",
+  "email": "siuorio1b@wisc.edu",
+  "gender": "Agender",
+  "ip_address": "172.74.162.199"
+}, {
+  "id": 49,
+  "first_name": "Angelica",
+  "last_name": "Ragat",
+  "email": "aragat1c@economist.com",
+  "gender": "Female",
+  "ip_address": "200.247.40.164"
+}, {
+  "id": 50,
+  "first_name": "Dode",
+  "last_name": "Van den Bosch",
+  "email": "dvandenbosch1d@yandex.ru",
+  "gender": "Female",
+  "ip_address": "112.215.3.35"
+},
+{
+  "id": 1,
+  "first_name": "Whit",
+  "last_name": "Loddon",
+  "email": "wloddon0@dmoz.org",
+  "gender": "Male",
+  "ip_address": "24.44.140.120"
+}, {
+  "id": 2,
+  "first_name": "Gypsy",
+  "last_name": "Danbye",
+  "email": "gdanbye1@seesaa.net",
+  "gender": "Female",
+  "ip_address": "217.42.140.160"
+}, {
+  "id": 3,
+  "first_name": "Abner",
+  "last_name": "Crafter",
+  "email": "acrafter2@discovery.com",
+  "gender": "Male",
+  "ip_address": "238.169.8.161"
+}, {
+  "id": 4,
+  "first_name": "Parrnell",
+  "last_name": "Grishakin",
+  "email": "pgrishakin3@soup.io",
+  "gender": "Male",
+  "ip_address": "183.155.106.109"
+}, {
+  "id": 5,
+  "first_name": "Denys",
+  "last_name": "Frankling",
+  "email": "dfrankling4@smugmug.com",
+  "gender": "Female",
+  "ip_address": "74.82.148.68"
+}, {
+  "id": 6,
+  "first_name": "Amelia",
+  "last_name": "Stonhard",
+  "email": "astonhard5@so-net.ne.jp",
+  "gender": "Female",
+  "ip_address": "32.180.189.164"
+}, {
+  "id": 7,
+  "first_name": "Kevan",
+  "last_name": "Fidelli",
+  "email": "kfidelli6@earthlink.net",
+  "gender": "Male",
+  "ip_address": "254.11.88.25"
+}, {
+  "id": 8,
+  "first_name": "Ursa",
+  "last_name": "Durbyn",
+  "email": "udurbyn7@dyndns.org",
+  "gender": "Female",
+  "ip_address": "125.73.67.47"
+}, {
+  "id": 9,
+  "first_name": "Victoria",
+  "last_name": "Lummus",
+  "email": "vlummus8@gmpg.org",
+  "gender": "Female",
+  "ip_address": "80.154.77.110"
+}, {
+  "id": 10,
+  "first_name": "Toni",
+  "last_name": "Stanyland",
+  "email": "tstanyland9@state.gov",
+  "gender": "Female",
+  "ip_address": "1.131.66.67"
+}, {
+  "id": 11,
+  "first_name": "Debora",
+  "last_name": "Vasquez",
+  "email": "dvasqueza@nps.gov",
+  "gender": "Female",
+  "ip_address": "137.17.61.219"
+}, {
+  "id": 12,
+  "first_name": "Merilee",
+  "last_name": "Braybrookes",
+  "email": "mbraybrookesb@army.mil",
+  "gender": "Female",
+  "ip_address": "137.171.245.139"
+}, {
+  "id": 13,
+  "first_name": "Garrek",
+  "last_name": "Scapelhorn",
+  "email": "gscapelhornc@vkontakte.ru",
+  "gender": "Male",
+  "ip_address": "197.9.140.213"
+}, {
+  "id": 14,
+  "first_name": "Towny",
+  "last_name": "Anglish",
+  "email": "tanglishd@homestead.com",
+  "gender": "Male",
+  "ip_address": "226.27.152.160"
+}, {
+  "id": 15,
+  "first_name": "Earle",
+  "last_name": "Ranklin",
+  "email": "erankline@is.gd",
+  "gender": "Male",
+  "ip_address": "255.182.10.75"
+}, {
+  "id": 16,
+  "first_name": "Yvor",
+  "last_name": "Brion",
+  "email": "ybrionf@who.int",
+  "gender": "Male",
+  "ip_address": "35.97.219.110"
+}, {
+  "id": 17,
+  "first_name": "Bink",
+  "last_name": "Bailess",
+  "email": "bbailessg@a8.net",
+  "gender": "Male",
+  "ip_address": "159.81.65.217"
+}, {
+  "id": 18,
+  "first_name": "Sibel",
+  "last_name": "Van Hesteren",
+  "email": "svanhesterenh@yahoo.co.jp",
+  "gender": "Female",
+  "ip_address": "37.166.130.99"
+}, {
+  "id": 19,
+  "first_name": "Sibella",
+  "last_name": "Bench",
+  "email": "sbenchi@nydailynews.com",
+  "gender": "Female",
+  "ip_address": "40.100.179.45"
+}, {
+  "id": 20,
+  "first_name": "Corbie",
+  "last_name": "Spavins",
+  "email": "cspavinsj@yellowbook.com",
+  "gender": "Male",
+  "ip_address": "102.92.133.145"
+}, {
+  "id": 21,
+  "first_name": "Beth",
+  "last_name": "Battersby",
+  "email": "bbattersbyk@cmu.edu",
+  "gender": "Female",
+  "ip_address": "194.248.28.186"
+}, {
+  "id": 22,
+  "first_name": "Tab",
+  "last_name": "Davidowich",
+  "email": "tdavidowichl@diigo.com",
+  "gender": "Male",
+  "ip_address": "123.105.144.163"
+}, {
+  "id": 23,
+  "first_name": "Adan",
+  "last_name": "Leavesley",
+  "email": "aleavesleym@wikispaces.com",
+  "gender": "Female",
+  "ip_address": "50.68.163.32"
+}, {
+  "id": 24,
+  "first_name": "Maurene",
+  "last_name": "Delgardillo",
+  "email": "mdelgardillon@cloudflare.com",
+  "gender": "Female",
+  "ip_address": "95.157.147.23"
+}, {
+  "id": 25,
+  "first_name": "Ben",
+  "last_name": "Quilliam",
+  "email": "bquilliamo@ifeng.com",
+  "gender": "Male",
+  "ip_address": "102.54.201.3"
+}, {
+  "id": 26,
+  "first_name": "Darda",
+  "last_name": "Ashbrook",
+  "email": "dashbrookp@nature.com",
+  "gender": "Non-binary",
+  "ip_address": "120.172.156.133"
+}, {
+  "id": 27,
+  "first_name": "Milt",
+  "last_name": "le Keux",
+  "email": "mlekeuxq@woothemes.com",
+  "gender": "Male",
+  "ip_address": "166.236.202.45"
+}, {
+  "id": 28,
+  "first_name": "Errol",
+  "last_name": "Campana",
+  "email": "ecampanar@webs.com",
+  "gender": "Polygender",
+  "ip_address": "13.197.8.200"
+}, {
+  "id": 29,
+  "first_name": "Orazio",
+  "last_name": "Lothean",
+  "email": "olotheans@xrea.com",
+  "gender": "Male",
+  "ip_address": "81.107.218.151"
+}, {
+  "id": 30,
+  "first_name": "Georgeanna",
+  "last_name": "Symcoxe",
+  "email": "gsymcoxet@sphinn.com",
+  "gender": "Female",
+  "ip_address": "44.124.86.124"
+}, {
+  "id": 31,
+  "first_name": "Chucho",
+  "last_name": "Tiltman",
+  "email": "ctiltmanu@edublogs.org",
+  "gender": "Bigender",
+  "ip_address": "63.145.239.165"
+}, {
+  "id": 32,
+  "first_name": "Robin",
+  "last_name": "Blaine",
+  "email": "rblainev@mozilla.org",
+  "gender": "Genderfluid",
+  "ip_address": "45.177.234.193"
+}, {
+  "id": 33,
+  "first_name": "Kevon",
+  "last_name": "Reasce",
+  "email": "kreascew@bigcartel.com",
+  "gender": "Genderfluid",
+  "ip_address": "123.213.81.59"
+}, {
+  "id": 34,
+  "first_name": "Hendrick",
+  "last_name": "Geany",
+  "email": "hgeanyx@skyrock.com",
+  "gender": "Male",
+  "ip_address": "56.65.97.249"
+}, {
+  "id": 35,
+  "first_name": "Chloette",
+  "last_name": "Shilleto",
+  "email": "cshilletoy@bravesites.com",
+  "gender": "Female",
+  "ip_address": "96.144.72.41"
+}, {
+  "id": 36,
+  "first_name": "Marji",
+  "last_name": "Benjafield",
+  "email": "mbenjafieldz@godaddy.com",
+  "gender": "Female",
+  "ip_address": "245.77.41.31"
+}, {
+  "id": 37,
+  "first_name": "Danit",
+  "last_name": "Anstey",
+  "email": "danstey10@wikispaces.com",
+  "gender": "Female",
+  "ip_address": "211.201.28.107"
+}, {
+  "id": 38,
+  "first_name": "Bald",
+  "last_name": "Meharry",
+  "email": "bmeharry11@so-net.ne.jp",
+  "gender": "Male",
+  "ip_address": "0.253.122.189"
+}, {
+  "id": 39,
+  "first_name": "Rosmunda",
+  "last_name": "Holleworth",
+  "email": "rholleworth12@123-reg.co.uk",
+  "gender": "Female",
+  "ip_address": "58.59.159.211"
+}, {
+  "id": 40,
+  "first_name": "Priscilla",
+  "last_name": "Pauletto",
+  "email": "ppauletto13@cnbc.com",
+  "gender": "Genderfluid",
+  "ip_address": "76.121.16.104"
+}, {
+  "id": 41,
+  "first_name": "Wenona",
+  "last_name": "Posner",
+  "email": "wposner14@altervista.org",
+  "gender": "Female",
+  "ip_address": "68.34.181.205"
+}, {
+  "id": 42,
+  "first_name": "Van",
+  "last_name": "Robshaw",
+  "email": "vrobshaw15@geocities.jp",
+  "gender": "Male",
+  "ip_address": "220.6.38.200"
+}, {
+  "id": 43,
+  "first_name": "Quinton",
+  "last_name": "Cuzen",
+  "email": "qcuzen16@phoca.cz",
+  "gender": "Male",
+  "ip_address": "244.255.28.107"
+}, {
+  "id": 44,
+  "first_name": "Becka",
+  "last_name": "Wafer",
+  "email": "bwafer17@si.edu",
+  "gender": "Genderqueer",
+  "ip_address": "84.172.81.111"
+}, {
+  "id": 45,
+  "first_name": "Cori",
+  "last_name": "Wollacott",
+  "email": "cwollacott18@comcast.net",
+  "gender": "Female",
+  "ip_address": "119.59.1.175"
+}, {
+  "id": 46,
+  "first_name": "Andrea",
+  "last_name": "Meeus",
+  "email": "ameeus19@weather.com",
+  "gender": "Male",
+  "ip_address": "210.130.110.17"
+}, {
+  "id": 47,
+  "first_name": "Carlita",
+  "last_name": "Point",
+  "email": "cpoint1a@marketwatch.com",
+  "gender": "Female",
+  "ip_address": "156.60.167.38"
+}, {
+  "id": 48,
+  "first_name": "Sondra",
+  "last_name": "Iuorio",
+  "email": "siuorio1b@wisc.edu",
+  "gender": "Agender",
+  "ip_address": "172.74.162.199"
+}, {
+  "id": 49,
+  "first_name": "Angelica",
+  "last_name": "Ragat",
+  "email": "aragat1c@economist.com",
+  "gender": "Female",
+  "ip_address": "200.247.40.164"
+}, {
+  "id": 50,
+  "first_name": "Dode",
+  "last_name": "Van den Bosch",
+  "email": "dvandenbosch1d@yandex.ru",
+  "gender": "Female",
+  "ip_address": "112.215.3.35"
+}
+]
+
+
+
+export const getUsers = function(page,limit) {
+    const array =[];
+    
+    for(let i=(page-1)*limit; i<(page*limit);i++){
+        array.push(users[i]);
+    }
+    return array;
+}
+
+export const getLength = function(){
+    return users.length 
+    
+
+}
